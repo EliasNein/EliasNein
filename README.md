@@ -6,11 +6,7 @@
 
 # Hi, ich bin Elias
 
-Ich komme aus Erlangen, habe Kaufmann im Einzelhandel gelernt und steige jetzt in die Softwareentwicklung ein. Ich bringe mir Programmieren selbst bei und setze es in eigenen Projekten um.
-
-## Mein Ziel
-
-<strong>Softwareentwickler</strong>
+Ich komme aus Erlangen, habe Kaufmann im Einzelhandel gelernt und mir macht es Spaß zu Coden.
 
 ## Projekte
 
@@ -43,12 +39,6 @@ Hard-Coded-Online-Shop im Stil von Amazon. Seiten für Produkte, Checkout, Beste
 **Sprachen:** Python, JavaScript, TypeScript, HTML, CSS
 **Werkzeuge:** Git, GitHub, Linux, systemd, FastAPI, React Native, Expo, SQLite, pytest, Jest, Playwright, Maestro, Stryker
 **Homelab:** TrueNAS, virtuelle Maschinen, Cloudflare Tunnel
-
-## Hintergrund
-
-Ausbildung zum Kaufmann im Einzelhandel bei Aldi Süd (2021 bis 2024), danach als Führungskraft übernommen, mit zeitweiser Vertretung der Filialleitung. Von dort nehme ich Verlässlichkeit und den Blick für Abläufe mit.
-
-Ich bevorzuge manuelles Programmieren, arbeite aber auch mit KI-Werkzeugen wie Claude Code. Aufbau, Entscheidungen, Prüfung und Betrieb meiner Projekte liegen bei mir.
 
 ## Neben dem Code
 
