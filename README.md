@@ -6,7 +6,7 @@
 
 # Hi, ich bin Elias
 
-Ich komme aus Erlangen, habe Kaufmann im Einzelhandel gelernt und mir macht es Spaß zu Coden.
+Ich komme aus Erlangen, bin SAP HCM Consultant und mir macht es Spaß zu Coden.
 
 ## Projekte
 
